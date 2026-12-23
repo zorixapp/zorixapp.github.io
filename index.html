@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09000f">
+
+<title>ZORIX ESPORTS | Official APK Download</title>
+<meta name="description" content="Download ZORIX ESPORTS official Android application. Join our gaming community.">
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+html{scroll-behavior:smooth;}
+
+body{
+ background:#08000e;
+ color:white;
+ font-family:Arial,sans-serif;
+ overflow-x:hidden;
+}
+
+header{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:13px 6%;
+ background:#10051b;
+ border-bottom:1px solid #9c00ff;
+ position:sticky;
+ top:0;
+ z-index:100;
+ box-shadow:0 0 20px #8500ff44;
+}
+
+.brand{
+ display:flex;
+ align-items:center;
+ gap:10px;
+ font-weight:bold;
+ color:#d7a5ff;
+ font-size:19px;
+}
+
+.brand img{
+ width:45px;
+ height:45px;
+ object-fit:contain;
+ border-radius:10px;
+}
+
+nav{
+ display:flex;
+ gap:20px;
+}
+
+nav a{
+ color:white;
+ text-decoration:none;
+ font-size:14px;
+ transition:.3s;
+}
+
+nav a:hover{color:#d000ff;}
+
+.hero{
+ min-height:570px;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:50px 15px;
+ background:radial-gradient(
+ ellipse at center,
+ #58009c 0%,#200033 45%,#08000e 85%
+ );
+}
+
+.logo{
+ width:min(250px,70vw);
+ max-height:250px;
+ object-fit:contain;
+ border-radius:25px;
+ box-shadow:0 0 40px #b000ff;
+ margin-bottom:25px;
+ animation:glow 3s infinite alternate;
+}
+
+@keyframes glow{
+ from{box-shadow:0 0 15px #8c00ff;}
+ to{box-shadow:0 0 45px #e000ff;}
+}
+
+h1{
+ font-size:clamp(35px,8vw,65px);
+ color:#e1baff;
+ text-shadow:0 0 25px #a000ff;
+}
+
+.hero p{
+ margin:13px 0;
+ color:#ddd;
+ font-size:16px;
+}
+
+.purple-btn{
+ display:inline-block;
+ padding:15px 28px;
+ border-radius:30px;
+ background:linear-gradient(90deg,#7400ff,#d000ff);
+ color:white;
+ text-decoration:none;
+ font-weight:bold;
+ border:1px solid #e5b5ff;
+ box-shadow:0 0 22px #9e00ff;
+ margin:10px;
+ cursor:pointer;
+ transition:.3s;
+}
+
+.purple-btn:hover{
+ transform:scale(1.06);
+ box-shadow:0 0 35px #c000ff;
+}
+
+section{
+ padding:65px 6%;
+ text-align:center;
+}
+
+.section-title{
+ font-size:30px;
+ color:#d7a0ff;
+ margin-bottom:30px;
+ text-shadow:0 0 15px #8500ff;
+}
+
+.card{
+ max-width:650px;
+ margin:auto;
+ padding:30px 20px;
+ border:1px solid #9200ff;
+ border-radius:20px;
+ background:linear-gradient(145deg,#1c092b,#0d0614);
+ box-shadow:0 0 25px #6500a844;
+}
+
+.app-logo{
+ width:100px;
+ height:100px;
+ object-fit:contain;
+ border-radius:15px;
+}
+
+.app-name{
+ font-size:27px;
+ margin:15px 0;
+ color:#e1baff;
+}
+
+.details{
+ color:#bbb;
+ line-height:2;
+ font-size:14px;
+}
+
+.download-count{
+ font-size:clamp(35px,8vw,50px);
+ color:#d99cff;
+ font-weight:bold;
+ margin:18px 0 5px;
+ text-shadow:0 0 20px #a000ff;
+}
+
+.count-label{
+ color:#bbb;
+ font-size:13px;
+ letter-spacing:2px;
+}
+
+.live-status{
+ display:inline-block;
+ margin-top:15px;
+ color:#40ff9c;
+ font-size:12px;
+}
+
+.live-dot{
+ display:inline-block;
+ width:8px;
+ height:8px;
+ border-radius:50%;
+ background:#35ff91;
+ margin-right:5px;
+ box-shadow:0 0 10px #35ff91;
+}
+
+.stats{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:15px;
+ max-width:650px;
+ margin:25px auto 0;
+}
+
+.stat-box{
+ padding:20px 10px;
+ border:1px solid #7800b9;
+ border-radius:15px;
+ background:#170923;
+}
+
+.stat-box h3{
+ color:#d99cff;
+ font-size:23px;
+}
+
+.stat-box p{
+ color:#aaa;
+ font-size:12px;
+ margin-top:7px;
+}
+
+.video-box{
+ max-width:700px;
+ margin:auto;
+ background:#170923;
+ border:1px solid #7900c9;
+ border-radius:18px;
+ padding:45px 15px;
+ color:#cda5e9;
+}
+
+.social-grid{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:15px;
+ max-width:650px;
+ margin:auto;
+}
+
+.social{
+ padding:20px 10px;
+ border-radius:14px;
+ background:#190a25;
+ border:1px solid #8500d9;
+ color:white;
+ text-decoration:none;
+ font-weight:bold;
+ transition:.3s;
+}
+
+.social:hover{
+ background:#6000a0;
+ transform:translateY(-4px);
+}
+
+.telegram{color:#36a9e8;}
+.instagram{color:#ff70b7;}
+.youtube{color:#ff4444;}
+.whatsapp{color:#30df79;}
+
+.notice{
+ font-size:12px;
+ color:#aaa;
+ margin-top:15px;
+ line-height:1.6;
+}
+
+footer{
+ padding:30px 15px;
+ text-align:center;
+ background:#10051b;
+ color:#aaa;
+ border-top:1px solid #6800a0;
+}
+
+footer a{
+ color:#d5a0ff;
+ text-decoration:none;
+}
+
+footer p{margin-top:12px;}
+
+@media(max-width:650px){
+ header{
+  padding:12px 4%;
+  flex-wrap:wrap;
+  gap:12px;
+ }
+
+ nav{
+  width:100%;
+  justify-content:center;
+  gap:13px;
+  flex-wrap:wrap;
+ }
+
+ nav a{font-size:12px;}
+
+ section{padding:50px 5%;}
+
+ .social-grid{
+  grid-template-columns:1fr 1fr;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="brand">
+  <img src="./logopng.png" alt="ZORIX Logo">
+  <span>ZORIX ESPORTS</span>
+ </div>
+
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#download">Download</a>
+  <a href="#video">Video</a>
+  <a href="#social">Social</a>
+ </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+ <img class="logo"
+ src="./logopng.png"
+ alt="ZORIX ESPORTS">
+
+ <h1>ZORIX ESPORTS</h1>
+
+ <p>DOWNLOAD • PLAY • DOMINATE</p>
+
+ <p>Welcome to the Official ZORIX ESPORTS Website</p>
+
+ <a class="purple-btn" href="#download">
+  ⬇ DOWNLOAD APK
+ </a>
+
+ <a class="purple-btn" href="#video">
+  ▶ WATCH VIDEO
+ </a>
+
+</section>
+
+<section id="download">
+
+ <h2 class="section-title">DOWNLOAD OUR APP</h2>
+
+ <div class="card">
+
+  <img class="app-logo"
+  src="./logopng.png"
+  alt="App Logo">
+
+  <h3 class="app-name">ZORIX ESPORTS</h3>
+
+  <p class="details">
+   Official Android Application<br>
+   Version: V1.0<br>
+   File: ZorixEsports-debug.8.apk
+  </p>
+
+  <div class="download-count" id="downloadCount">
+   50,000+
+  </div>
+
+  <div class="count-label">
+   TOTAL APK DOWNLOADS
+  </div>
+
+  <p class="live-status" id="countStatus">
+   <span class="live-dot"></span>
+   Connecting to GitHub...
+  </p>
+
+  <br>
+
+  <a class="purple-btn"
+   href="https://github.com/seekhogyan0-del/-zorix-esports-app/releases/download/V1.0/ZorixEsports-debug.8.apk"
+   id="downloadButton">
+   ⬇ DOWNLOAD NOW
+  </a>
+
+  <p class="notice">
+   Download the official Android APK.<br>
+   Install only apps you trust.
+  </p>
+
+ </div>
+
+ <div class="stats">
+
+  <div class="stat-box">
+   <h3>50K+</h3>
+   <p>Starting Downloads</p>
+  </div>
+
+  <div class="stat-box">
+   <h3>24/7</h3>
+   <p>Gaming Community</p>
+  </div>
+
+ </div>
+
+</section>
+
+<section id="video">
+
+ <h2 class="section-title">ZORIX ESPORTS VIDEO</h2>
+
+ <div class="video-box">
+
+  <div style="font-size:50px">▶</div>
+
+  <h3>WATCH OUR VIDEOS</h3>
+
+  <p style="margin-top:10px">
+   Watch the latest ZORIX ESPORTS updates.
+  </p>
+
+  <a class="purple-btn"
+   href="https://youtube.com/@zorixesports?si=mhNR8PNO_rsFwDhC"
+   target="_blank" rel="noopener">
+   ▶ WATCH YOUTUBE
+  </a>
+
+ </div>
+
+</section>
+
+<section id="social">
+
+ <h2 class="section-title">JOIN OUR COMMUNITY</h2>
+
+ <div class="social-grid">
+
+  <a class="social telegram"
+   href="https://t.me/ZORIXESPORTS"
+   target="_blank" rel="noopener">
+   ✈ TELEGRAM
+  </a>
+
+  <a class="social instagram"
+   href="https://www.instagram.com/zorix.esports?avpt=MWZhNGFvZXZqeDlxMQ=="
+   target="_blank" rel="noopener">
+   ◎ INSTAGRAM
+  </a>
+
+  <a class="social youtube"
+   href="https://youtube.com/@zorixesports?si=mhNR8PNO_rsFwDhC"
+   target="_blank" rel="noopener">
+   ▶ YOUTUBE
+  </a>
+
+  <a class="social whatsapp"
+   href="https://whatsapp.com/channel/0029Vb9TmFfIyPtasAi7ra30"
+   target="_blank" rel="noopener">
+   ● WHATSAPP
+  </a>
+
+ </div>
+
+</section>
+
+<section id="about">
+
+ <h2 class="section-title">ABOUT ZORIX ESPORTS</h2>
+
+ <div class="card">
+
+  <h3>ZORIX ESPORTS</h3>
+
+  <p class="details" style="margin-top:15px">
+   Welcome to ZORIX ESPORTS.
+   Download our official application and join our gaming community.
+   Follow our social media channels for updates,
+   tournaments and gaming news.
+  </p>
+
+ </div>
+
+</section>
+
+</main>
+
+<footer>
+
+ <h3 style="color:#d7a0ff">
+  ZORIX ESPORTS
+ </h3>
+
+ <p>PLAY • COMPETE • DOMINATE</p>
+
+ <p>
+  © <span id="year"></span>
+  ZORIX ESPORTS. All Rights Reserved.
+ </p>
+
+ <p>
+  <a href="#home">Home</a> |
+  <a href="#download">Download</a> |
+  <a href="#social">Social Media</a>
+ </p>
+
+</footer>
+
+<script>
+
+document.getElementById("year").textContent =
+ new Date().getFullYear();
+
+// Starting count supplied by website owner
+const startingDownloads = 50000;
+
+async function loadDownloadCount(){
+
+ const output =
+  document.getElementById("downloadCount");
+
+ const status =
+  document.getElementById("countStatus");
+
+ try{
+
+  const api =
+   "https://api.github.com/repos/seekhogyan0-del/-zorix-esports-app/releases/tags/V1.0";
+
+  const response = await fetch(api,{
+   headers:{
+    "Accept":"application/vnd.github+json"
+   },
+   cache:"no-store"
+  });
+
+  if(!response.ok){
+   throw new Error("GitHub API unavailable");
+  }
+
+  const release = await response.json();
+
+  const apk = release.assets.find(asset =>
+   asset.name === "ZorixEsports-debug.8.apk"
+  );
+
+  if(!apk){
+   throw new Error("APK not found");
+  }
+
+  const totalDownloads =
+   startingDownloads + Number(apk.download_count);
+
+  output.textContent =
+   totalDownloads.toLocaleString("en-IN") + "+";
+
+  status.innerHTML =
+   '<span class="live-dot"></span> LIVE GITHUB STATISTICS';
+
+ }catch(error){
+
+  output.textContent =
+   startingDownloads.toLocaleString("en-IN") + "+";
+
+  status.textContent =
+   "Live statistics temporarily unavailable";
+
+ }
+
+}
+
+loadDownloadCount();
+setInterval(loadDownloadCount,60000);
+
+</script>
+
+</body>
+</html>
